@@ -1,0 +1,10 @@
+E:\WORKSHOP\CRUD Operation\Visual Studio\CRUD_Operation\bin\Debug\CRUD_Operation.exe.config
+E:\WORKSHOP\CRUD Operation\Visual Studio\CRUD_Operation\bin\Debug\CRUD_Operation.exe
+E:\WORKSHOP\CRUD Operation\Visual Studio\CRUD_Operation\bin\Debug\CRUD_Operation.pdb
+E:\WORKSHOP\CRUD Operation\Visual Studio\CRUD_Operation\obj\Debug\CRUD_Operation.csproj.AssemblyReference.cache
+E:\WORKSHOP\CRUD Operation\Visual Studio\CRUD_Operation\obj\Debug\CRUD_Operation.Form1.resources
+E:\WORKSHOP\CRUD Operation\Visual Studio\CRUD_Operation\obj\Debug\CRUD_Operation.Properties.Resources.resources
+E:\WORKSHOP\CRUD Operation\Visual Studio\CRUD_Operation\obj\Debug\CRUD_Operation.csproj.GenerateResource.cache
+E:\WORKSHOP\CRUD Operation\Visual Studio\CRUD_Operation\obj\Debug\CRUD_Operation.csproj.CoreCompileInputs.cache
+E:\WORKSHOP\CRUD Operation\Visual Studio\CRUD_Operation\obj\Debug\CRUD_Operation.exe
+E:\WORKSHOP\CRUD Operation\Visual Studio\CRUD_Operation\obj\Debug\CRUD_Operation.pdb
